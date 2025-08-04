@@ -1,0 +1,86 @@
+*{
+  margin:0px;
+  padding:0px;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+.headerSection{
+  display:flex;
+  justify-content: space-between;
+  padding:10px;
+  background-color: rgb(251, 111, 24);
+  color:rgb(18, 14, 14);
+  padding-top:20px;
+}
+.search {
+  flex: 1;
+  max-width: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.search input {
+  width: 100%;
+  max-width: 250px;
+  padding: 8px 12px;
+  border: 1px solid #444;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+  outline: none;
+}
+
+/* better spacing for right actions */
+.right {
+  flex: 0 0 auto;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.signin,
+.cart {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.center ul li{
+  list-style:none;
+  display:inline-flex;
+  margin:0px 10px;
+}
+  .left{
+    flex:2;
+    space: between 30px;
+    /* border:1px solid #000; */
+  }
+  .center{
+    flex:2;
+    /* border:1px solid #000; */
+  }
+  .title{
+    font-size:1 rem;
+  }
+  .bannerBox img{
+    width:100%;
+  }
+  .bannerBox{
+    margin:10px 0px;
+  }
+  .menImages{
+    display:flex;
+    gap:10px;
+  }
+  .menImages img{
+    width:220%;
+    height:220px;
+  }
+  .womenImages{
+    display:flex;
+    gap:10px;
+  }
+  .womenImages img{
+    width:220%;
+    height:220px;
+  }
+  
